@@ -1,1 +1,1 @@
-How to test this repo
+手順書とか、仕様書とか、ここに書こうかな
